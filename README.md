@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Sandhya 👋
 
-<!--
-**Sandhya-0227/Sandhya-0227** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst based in Hyderabad, India. I turn raw data into clear business insights using SQL, Power BI, Python, and Excel. Actively seeking entry-level roles in data analytics.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Certifications
+- Google Data Analytics Professional Certificate — Coursera
+- Microsoft Power BI Data Analyst Professional Certificate — Coursera
+
+---
+
+## 🛠️ Tools & Skills
+`SQL` `Power BI` `Excel` `Python (pandas, matplotlib)` `Data Visualisation` `ETL & Data Cleaning`
+
+---
+
+## 📂 Featured Projects
+
+**Personal Finance Tracker**
+End-to-end analytics solution tracking income, expenses, and savings trends with an interactive Power BI dashboard.
+`SQL` `Excel` `Power BI`
+
+**Loan Default Risk Segmentation**
+Credit risk scoring system using an 8-CTE weighted SQL scorecard to segment borrowers by default probability.
+`SQL Server` `CTEs` `Power BI`
+
+**Marketing Campaign ROI Tracker**
+Channel-wise ROI comparison using a reusable SQL VIEW, with Excel summaries and Power BI visualisation.
+`SQL` `Excel` `Power BI`
+
+---
+
+## 🔨 Currently Building
+Analysing the **Olist Brazilian E-Commerce dataset** — identifying which product categories, seller regions, and customer segments drive revenue vs. losses. Stack: Python · SQL · Excel · Power BI.
+
+---
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](www.linkedin.com/in/n-sandhyarani)
